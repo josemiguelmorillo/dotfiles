@@ -6,7 +6,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 COMMON_STOW_DIR="$DOTFILES_DIR/stow/common"
 WSL_STOW_DIR="$DOTFILES_DIR/stow/wsl"
 BACKUP_DIR="$HOME/.dotfiles-backup/$(date +%Y%m%d-%H%M%S)"
-COMMON_PACKAGES=(ctags fabric vim)
+COMMON_PACKAGES=(bin ctags fabric vim)
 WSL_PACKAGES=(git tmux zsh)
 SKIP_INSTALL=${DOTFILES_SKIP_INSTALL:-0}
 

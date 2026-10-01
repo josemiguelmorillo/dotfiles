@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+if ! tmux has-session -t '=main' 2>/dev/null; then
+  tmux new-session -d -s main -n codex -c ~/Projects/clients/tifin/at-work/platform 'codex'
+  tmux split-window -h -p 30 -t main:codex
+  tmux select-pane -t main:codex -L
+
+  tmux new-window -t main -n claude -c ~/Projects/clients/tifin/at-work/platform 'claude'
+  tmux split-window -h -p 30 -t main:claude
+  tmux select-pane -t main:claude -L
+  tmux select-window -t main:claude
+fi
+
+if [[ -n "${TMUX:-}" ]]; then
+  exec tmux switch-client -t '=main'
+fi
+
+exec tmux attach-session -t '=main'

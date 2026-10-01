@@ -6,7 +6,7 @@ DOTFILES_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 BREWFILE="$DOTFILES_DIR/Brewfile"
 COMMON_STOW_DIR="$DOTFILES_DIR/stow/common"
 MACOS_STOW_DIR="$DOTFILES_DIR/stow/macos"
-COMMON_PACKAGES=(ctags fabric glab-cli htop vim)
+COMMON_PACKAGES=(bin ctags fabric glab-cli htop vim)
 MACOS_PACKAGES=(aerospace ghostty git kitty ssh tmux zsh)
 BACKUP_DIR="$(mktemp -d "${TMPDIR:-/tmp}/dotfiles-bootstrap.XXXXXX")"
 rmdir "$BACKUP_DIR"

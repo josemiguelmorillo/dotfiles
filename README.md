@@ -41,7 +41,7 @@ DOTFILES_SKIP_INSTALL=1 ./bootstrap-wsl.sh
 
 ```text
 stow/
-├── common/  # Vim, ctags, and Fabric patterns
+├── common/  # Shell launchers, Vim, ctags, and Fabric patterns
 ├── macos/   # macOS Git, SSH, tmux, Zsh, Ghostty, and Kitty settings
 └── wsl/     # WSL Git, tmux, and Zsh settings
 ```
@@ -62,6 +62,12 @@ before using its host aliases.
 
 ## Shell helpers
 
+- `tmux-main` opens the `main` session with two windows (`codex` and `claude`),
+  each with side-by-side panes sized approximately 70% left and 30% right.
+  The left panes start Codex and Claude in `~/Projects/clients/tifin/at-work/platform`;
+  the Claude window is selected initially.
+  Subsequent runs reconnect to the existing session. Inside tmux, it switches
+  to that session. Bootstrap installs the launcher in `~/.local/bin`.
 - `t` starts or attaches to one tmux session for the current project.
 - `ta` selects an existing tmux session with `fzf`.
 - `tk` selects an existing tmux session with `fzf` and kills it.
