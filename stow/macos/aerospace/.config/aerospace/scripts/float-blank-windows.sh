@@ -4,6 +4,7 @@ set -euo pipefail
 # Apps that are allowed to have blank titles and should stay tiled.
 keep_tiled_app_ids='
 com.mitchellh.ghostty
+net.kovidgoyal.kitty
 '
 
 aerospace list-windows --all --format '%{window-id}%{tab}%{app-bundle-id}%{tab}%{app-name}%{tab}%{window-layout}%{tab}%{window-title}' |

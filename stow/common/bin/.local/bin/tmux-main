@@ -4,11 +4,11 @@ set -euo pipefail
 
 if ! tmux has-session -t '=main' 2>/dev/null; then
   tmux new-session -d -s main -n codex -c ~/Projects/clients/tifin/at-work/platform 'codex'
-  tmux split-window -h -p 30 -t main:codex
+  tmux split-window -h -p 25 -t main:codex -c ~/Projects/clients/tifin/at-work/platform 
   tmux select-pane -t main:codex -L
 
   tmux new-window -t main -n claude -c ~/Projects/clients/tifin/at-work/platform 'claude'
-  tmux split-window -h -p 30 -t main:claude
+  tmux split-window -h -p 25 -t main:claude -c ~/Projects/clients/tifin/at-work/platform 
   tmux select-pane -t main:claude -L
   tmux select-window -t main:claude
 fi
