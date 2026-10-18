@@ -286,3 +286,7 @@ neutral() {
 export PATH="$PATH:/Users/josemiguelmorillo/.lmstudio/bin"
 # End of LM Studio CLI section
 #
+#
+export CONFLUENCE_EMAIL=josemiguel.morillo@tifin.com
+export CONFLUENCE_API_TOKEN="$(security find-generic-password -a "$USER" -s confluence-api-token -w 2>/dev/null)"
+export PATH="$HOME/.local/bin:$PATH"
